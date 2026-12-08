@@ -89,7 +89,7 @@ See [docs/sync-protocol.md](docs/sync-protocol.md) for the full end-to-end encry
 
 ## About the developer
 
-I build mobile and web apps, with a focus on privacy, security and reliable offline behaviour. I'm available for freelance and contract work and **can take on any kind of app development**: Android and cross-platform mobile apps, backends and APIs, automation and AI integrations.
+I build mobile and web apps, with a focus on privacy, security and reliable offline behaviour. I'm available for freelance and contract work and **can take on any kind of app development**: Android and cross-platform mobile apps, backends and APIs, and automation.
 
 I prefer written communication (chat, email, issues and specs) and write fluent English.
 
